@@ -3,8 +3,7 @@
 Earlier versions of the driver could be found at from https://github.com/IBM-BLuemix/terraform/releases which includes all the versions up-to v0.3.
 
 We have simplified the resource names in v0.4. The provider name has been changed from **ibmcloud** to **ibm**
-
-Here is a list of old vs new names
+Here is a list of old vs new names. You can use the migration file provided in the [repo](https://github.com/IBM-Bluemix/terraform-provider-ibm/blob/master/migration/migration.txt) to make the changes in your current configuration files
 
 **Cloud Foundry**
 

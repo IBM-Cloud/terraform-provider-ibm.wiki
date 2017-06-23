@@ -23,6 +23,8 @@ Old | New
 ---------- | -------------
 ibmcloud_cs_cluster | ibm_container_cluster
 ibmcloud_cs_cluster_service_bind | ibm_container_bind_service
+ibmcloud_cs_worker | ibm_container_cluster_worker
+ibmcloud_cs_cluster_config | ibm_container_cluster_config
 
 
 **Compute Resource**
@@ -45,6 +47,12 @@ Old | New
 ibmcloud_infra_fw_hardware_dedicated | ibm_firewall
 ibmcloud_infra_fw_hardware_dedicated_rules | ibm_firewall_policy
 
+
+**Image Resource**
+
+Old | New  
+---------- | ---------- |
+ibmcloud_infra_image_template | ibm_compute_image_template
 
 **Network Resource**
 

@@ -81,5 +81,3 @@ ibmcloud_infra_lb_vpx | ibm_lb_vpx
 ibmcloud_infra_lb_vpx_ha | ibm_lb_vpx_ha
 ibmcloud_infra_lb_vpx_service | ibm_lb_vpx_service
 ibmcloud_infra_lb_vpx_vip | ibm_lb_vpx_vip
-
-Note that the provider has been changed from **_ibmcloud_** to **_ibm_**

@@ -1,6 +1,10 @@
 # Changes from previous versions
 
-We have simplified the resource names in v0.4. Here is a list of old vs new names
+Earlier versions of the driver could be found at from https://github.com/IBM-BLuemix/terraform/releases which includes all the versions up-to v0.3.
+
+We have simplified the resource names in v0.4. The provider name has been changed from **ibmcloud** to **ibm**
+
+Here is a list of old vs new names
 
 **Cloud Foundry**
 
@@ -77,3 +81,5 @@ ibmcloud_infra_lb_vpx | ibm_lb_vpx
 ibmcloud_infra_lb_vpx_ha | ibm_lb_vpx_ha
 ibmcloud_infra_lb_vpx_service | ibm_lb_vpx_service
 ibmcloud_infra_lb_vpx_vip | ibm_lb_vpx_vip
+
+Note that the provider has been changed from **_ibmcloud_** to **_ibm_**
